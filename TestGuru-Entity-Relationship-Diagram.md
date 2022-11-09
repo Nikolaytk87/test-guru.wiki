@@ -1,2 +1,2 @@
 
-![test_guru drawio](https://user-images.githubusercontent.com/42153211/200897896-dc281a9d-684f-4ee5-ae4c-16e2f5dddde4.svg)
+![test_guru drawio](https://user-images.githubusercontent.com/42153211/200929518-74297f52-ba38-460e-bf18-bf69b09ce320.svg)
